@@ -63,7 +63,6 @@ A infraestrutura criada por este projeto consiste nos seguintes componentes prin
 | `.terraform.lock.hcl`| Arquivo de bloqueio que registra a versão exata do provedor (AWS `~> 5.0`). |
 | `terraform.tfstate*` | Arquivos de estado do Terraform (o atual e um backup) que rastreiam os recursos criados. |
 
-*(Nota: O arquivo `eip.tf`, que continha definições de Elastic IP comentadas, foi omitido desta documentação conforme solicitado.)*
 
 ## Pré-requisitos
 
